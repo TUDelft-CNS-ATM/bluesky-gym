@@ -15,8 +15,10 @@ git clone --branch AI4REAL-NET-Competition --single-branch https://github.com/TU
 cd bluesky-gym
 ```
 
-Requires Python ≥ 3.10. The project is managed with [uv](https://docs.astral.sh/uv/)
-(there is a `uv.lock`), but any virtualenv works.
+The project requires Python ≥ 3.10.
+[uv](https://docs.astral.sh/uv/) uses Python 3.13 by default from `.python-version`.
+The Pygame version in `uv.lock` has prebuilt Windows wheels for Python 3.13.
+If you create a virtual environment yourself on Windows, use Python 3.13 for the wheel-based setup.
 
 ```bash
 # with uv (creates .venv from the lockfile)
